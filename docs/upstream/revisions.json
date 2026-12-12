@@ -1,0 +1,112 @@
+{
+  "sam2": {
+    "repo": "facebookresearch/sam2",
+    "revision": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "files": {
+      "README.md": "eea69ee1042fb30933c5ca5019fbf0f6f9366cec5e792109281b5023a4f1589c",
+      "LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "setup.py": "9ca49a33def161d2cafa56ddef744178fa56d3219242bd8b69909904c2e63dff",
+      "sam2/sam2_video_predictor.py": "912555920a77f72ded07839efa33fcceecc79f3523abbec783f0be46ee2c55c2",
+      "sam2/utils/misc.py": "01600c01c161cd079d7106fb1d4da845cf91aa31ab2bcecaf8cb151b6d6d20a2"
+    }
+  },
+  "cotracker": {
+    "repo": "facebookresearch/co-tracker",
+    "revision": "82e02e8029753ad4ef13cf06be7f4fc5facdda4d",
+    "files": {
+      "README.md": "214ec02decccf2b5d10477398018f7b6b69d20e2b9e16d483f130595424adabf",
+      "LICENSE.md": "1d8ca66080a2701508a70be4ddad4be28c509bcc3397a682fb8edf767fdd7a00",
+      "hubconf.py": "7f43a7007762cf71d771fa218047b7e9011f1ec0705270aa7e5b10de157274f3",
+      "cotracker/predictor.py": "783536d6c77790fa6c8e005f2df1d6bd4f0d8955c2c67d464bfb4e64d366375f",
+      "online_demo.py": "003576e27e2f496e255c86e6df59b19ff2a18c3ee56e4d1dd3f408918340840f",
+      "setup.py": "efe939de63c26ad3045fcde411893429f83d4cdfe1909a184897cf9aa803e5ab"
+    }
+  },
+  "eagle": {
+    "repo": "NVlabs/Eagle",
+    "revision": "783f656d127ee498137b5ff52603ce36c292d317",
+    "files": {
+      "Embodied/README.md": "c89d1cf4a4ffb4cd0cb93859b97841d7fa308f1a938d1afd63eedbb6bee83d77"
+    }
+  },
+  "locate": {
+    "repo": "nvidia/LocateAnything-3B",
+    "revision": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+    "files": [
+      ".gitattributes",
+      "LICENSE",
+      "README.md",
+      "added_tokens.json",
+      "all_results.json",
+      "assets/coco_lvis.png",
+      "assets/decoding_demo.mp4",
+      "assets/demo.mp4",
+      "assets/dense_object_detection.png",
+      "assets/layout_ocr.png",
+      "assets/pointing.png",
+      "assets/referring.png",
+      "assets/sspro.png",
+      "assets/teaser.jpg",
+      "batch_infer.py",
+      "batch_utils/README.md",
+      "batch_utils/__init__.py",
+      "batch_utils/engine_hybrid.py",
+      "batch_utils/hybrid_runtime.py",
+      "chat_template.json",
+      "config.json",
+      "configuration_locateanything.py",
+      "configuration_qwen2.py",
+      "generate_utils.py",
+      "generation_config.json",
+      "image_processing_locateanything.py",
+      "kernel_utils/README.md",
+      "kernel_utils/__init__.py",
+      "kernel_utils/range_attention.py",
+      "mask_magi_utils.py",
+      "mask_sdpa_utils.py",
+      "merges.txt",
+      "model-00001-of-00002.safetensors",
+      "model-00002-of-00002.safetensors",
+      "model.safetensors.index.json",
+      "modeling_locateanything.py",
+      "modeling_qwen2.py",
+      "modeling_vit.py",
+      "preprocessor_config.json",
+      "processing_locateanything.py",
+      "processor_config.json",
+      "pyproject.toml",
+      "special_tokens_map.json",
+      "tokenizer_config.json",
+      "trainer_state.json",
+      "training_args.bin",
+      "vocab.json"
+    ]
+  },
+  "sam_weights": {
+    "repo": "facebook/sam2.1-hiera-base-plus",
+    "revision": "b7320756a13354e7530a63935656d35b2f91a290",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "config.json",
+      "model.safetensors",
+      "preprocessor_config.json",
+      "processor_config.json",
+      "sam2.1_hiera_b+.yaml",
+      "sam2.1_hiera_base_plus.pt",
+      "video_preprocessor_config.json"
+    ]
+  },
+  "point_weights": {
+    "repo": "facebook/cotracker3",
+    "revision": "bf55ea50d4390e1820a267f131cd6587240fb2c5",
+    "files": [
+      ".gitattributes",
+      "README.md",
+      "baseline_offline.pth",
+      "baseline_online.pth",
+      "scaled_offline.pth",
+      "scaled_online.pth"
+    ]
+  }
+}

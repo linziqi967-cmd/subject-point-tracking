@@ -1,0 +1,5 @@
+numpy==2.2.6
+pillow==11.3.0
+opencv-python-headless==4.12.0.88
+mcp==1.13.1
+psutil==7.0.0

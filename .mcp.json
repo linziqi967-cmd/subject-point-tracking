@@ -1,0 +1,3 @@
+{
+  "mcpServers": {"subject-point-tracking": {"command": "py.exe", "args": ["-3.12", "./scripts/launch.py", "mcp"]}}
+}

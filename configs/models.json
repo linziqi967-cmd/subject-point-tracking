@@ -1,0 +1,51 @@
+{
+  "sam2": {
+    "enabled": true,
+    "license": "Apache-2.0",
+    "code_source": "https://github.com/facebookresearch/sam2",
+    "code_revision": "2b90b9f5ceec907a1c18123530e92e794ad901a4",
+    "weight_repo": "facebook/sam2.1-hiera-base-plus",
+    "weight_revision": "b7320756a13354e7530a63935656d35b2f91a290",
+    "weights": "models/sam2.1_hiera_base_plus.pt",
+    "validation_status": "RUNTIME_TESTED_GPU_FULL_VIDEO"
+  },
+  "cotracker_offline": {
+    "enabled": false,
+    "license": "CC-BY-NC-4.0",
+    "code_source": "https://github.com/facebookresearch/co-tracker",
+    "code_revision": "82e02e8029753ad4ef13cf06be7f4fc5facdda4d",
+    "weight_repo": "facebook/cotracker3",
+    "weight_revision": "bf55ea50d4390e1820a267f131cd6587240fb2c5",
+    "weights": "models/scaled_offline.pth",
+    "validation_status": "RUNTIME_TESTED_CPU_SHORT_CLIP"
+  },
+  "cotracker_online": {
+    "enabled": false,
+    "license": "CC-BY-NC-4.0",
+    "code_source": "https://github.com/facebookresearch/co-tracker",
+    "code_revision": "82e02e8029753ad4ef13cf06be7f4fc5facdda4d",
+    "weight_repo": "facebook/cotracker3",
+    "weight_revision": "bf55ea50d4390e1820a267f131cd6587240fb2c5",
+    "weights": "models/scaled_online.pth",
+    "validation_status": "RUNTIME_TESTED_CPU_SHORT_CLIP"
+  },
+  "locate": {
+    "enabled": false,
+    "license": "NVIDIA academic/non-profit research only; Qwen Research License component",
+    "code_source": "https://huggingface.co/nvidia/LocateAnything-3B",
+    "code_revision": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+    "weight_repo": "nvidia/LocateAnything-3B",
+    "weight_revision": "c32291ca5e996f5a7a485845b4f57a233936bba0",
+    "weights": "models/locate",
+    "remote_code_review": "REVIEWED_PINNED",
+    "validation_status": "RUNTIME_TESTED_GPU_REFERENCE_FRAME"
+  },
+  "bytetrack": {
+    "status": "OPTIONAL_NOT_CONFIGURED",
+    "requires": "external detector results; no detector bundled"
+  },
+  "botsort": {
+    "status": "OPTIONAL_NOT_CONFIGURED",
+    "requires": "external detector results; no detector bundled"
+  }
+}

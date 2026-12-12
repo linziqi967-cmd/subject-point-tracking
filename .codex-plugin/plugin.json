@@ -1,0 +1,28 @@
+{
+  "name": "subject-point-tracking",
+  "version": "0.3.0+codex.20260930",
+  "description": "Independent local subject masks, point trajectories and reference-frame grounding.",
+  "author": {
+    "name": "Local developer"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Subject & Point Tracking",
+    "shortDescription": "多目标关系交互、无损帧复用与局部纠错",
+    "longDescription": "SAM 2.1 蒙版与 CoTracker3 点追踪，新增独立 ONNX 目标关系分析、无损交互缓存和流式预览。",
+    "developerName": "Local developer",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "使用 GPU 追踪完整视频主体，并导出蒙版。",
+      "追踪视频中的点并导出轨迹。",
+      "打开本地标注预览界面。"
+    ],
+    "composerIcon": "./assets/studio-mark-261212.png",
+    "logo": "./assets/studio-mark-261212.png"
+  },
+  "mcpServers": "./.mcp.json"
+}

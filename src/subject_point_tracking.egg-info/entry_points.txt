@@ -1,0 +1,2 @@
+[console_scripts]
+spt = subject_point_tracking.cli:main
